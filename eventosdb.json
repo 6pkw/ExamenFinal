@@ -1,0 +1,128 @@
+[
+  {
+    "id": "evt-0011",
+    "title": "THE BEATLES SINFONÍA 360°",
+    "categoria": "🎵 Música",
+    "artistas": ["💎 Orquesta Sinfónica"],
+    "ciudad": "🏙️ Lima",
+    "lugar": "📍 Por confirmar",
+    "fecha": "📅 2025",
+    "hora": "🕒 Por confirmar",
+    "precios": "💵 100.00",
+    "moneda": "🪙 PEN",
+    "stock": "📈 1000",
+    "soldOut": false,
+    "popularidad": "⭐ 90",
+    "imagen": "1.jpg",
+    "descripcion": "📗 ¡Una experiencia inmersiva que une música sinfónica, teatro y tecnología para revivir la magia de The Beatles como nunca antes! Una orquesta sinfónica interpretará arreglos inéditos en un escenario 360° que llevará al público a un viaje único lleno de emoción y recuerdos.",
+    "politicas": {
+      "edad": "👥 Todas las edades",
+      "reembolso": "♻️ Reembolso hasta 48h antes"
+    }
+  },
+  {
+    "id": "evt-0012",
+    "title": "Otaku Kai Halloween 2025",
+    "categoria": "☘️ Festival",
+    "artistas": ["💎 Alfonso Obregón"],
+    "ciudad": "🏙️ Lima",
+    "lugar": "📍 Villa Victoria Park",
+    "fecha": "📅 26/10/2025",
+    "hora": "🕒 Todo el día",
+    "precios": "💵 40.00",
+    "moneda": "🪙 PEN",
+    "stock": "📈 5000",
+    "soldOut": false,
+    "popularidad": "⭐ 85",
+    "imagen": "2.jpg",
+    "descripcion": "📗 Acompáñanos este 26 de octubre en Villa Victoria Park para vivir un día lleno de actividades en Otaku Kai Halloween 2025. Invitado especial: Alfonso Obregón (voz de Kakashi, Shrek, Reiner y muchos más).",
+    "politicas": {
+      "edad": "👥 Todas las edades",
+      "reembolso": "❌ No reembolsable"
+    }
+  },
+  {
+    "id": "evt-0013",
+    "title": "SEGÚN DISTRITOS: Claudio Revatta",
+    "categoria": "🎤 Stand-Up",
+    "artistas": ["💎 Claudio Revatta"],
+    "ciudad": "🏙️ Lima",
+    "lugar": "📍 Por confirmar",
+    "fecha": "📅 2025",
+    "hora": "🕒 20:00 - 22:30",
+    "precios": "💵 50.00",
+    "moneda": "🪙 PEN",
+    "stock": "📈 700",
+    "soldOut": false,
+    "popularidad": "⭐ 80",
+    "imagen": "3.jpg",
+    "descripcion": "📗 Un show donde Claudio Revatta combina stand-up e improvisación, dando vida a Patrick Rockefeller y al Bryan. Interactúa en vivo con ambos personajes y disfruta de las comparaciones más divertidas de los distritos limeños.",
+    "politicas": {
+      "edad": "👥 16+",
+      "reembolso": "❌ No reembolsable"
+    }
+  },
+  {
+    "id": "evt-0014",
+    "title": "El Concierto Oficial de los Brainrots Italianos",
+    "categoria": "🎭 Teatro Musical",
+    "artistas": ["💎 Tralalero Tralalá", "💎 Vaca Saturno Saturnina", "💎 Bombini Gusini", "💎 Espressona Signora"],
+    "ciudad": "🏙️ Lima",
+    "lugar": "📍 Por confirmar",
+    "fecha": "📅 2025",
+    "hora": "🕒 18:00 - 21:00",
+    "precios": "💵 120.00",
+    "moneda": "🪙 PEN",
+    "stock": "📈 5000",
+    "soldOut": false,
+    "popularidad": "⭐ 97",
+    "imagen": "4.jpg",
+    "descripcion": "📗 El Mundo Brainrots abre sus puertas con una nueva temporada llena de locura y diversión. Nuevos mundos, aventuras, musicales y personajes: Vaca Saturno, Br Br Patapim, Lirili Larila, Bombardino Crocodilo, Chimpanzini Bananini ¡y más! Prepárate para el espectáculo infantil del año con entradas limitadas.",
+    "politicas": {
+      "edad": "👥 Todas las edades",
+      "reembolso": "❌ No reembolsable"
+    }
+  },
+  {
+    "id": "evt-0015",
+    "title": "Tributo a Vilma Palma e Vampiros",
+    "categoria": "🎵 Música",
+    "artistas": ["💎 Gin Tonic", "💎 Neth"],
+    "ciudad": "🏙️ Lima",
+    "lugar": "📍 Yield Rock",
+    "fecha": "📅 2025",
+    "hora": "🕒 21:00 - 02:00",
+    "precios": "💵 80.00",
+    "moneda": "🪙 PEN",
+    "stock": "📈 1200",
+    "soldOut": false,
+    "popularidad": "⭐ 88",
+    "imagen": "5.jpg",
+    "descripcion": "📗 Gin Tonic presenta el tributo oficial a Vilma Palma e Vampiros en Perú, junto con un especial de Los Auténticos Decadentes y Los Fabulosos Cadillacs. Temazos como La Pachanga, Auto Rojo, Matador y más. Apertura de puertas: 7 pm.",
+    "politicas": {
+      "edad": "👥 18+",
+      "reembolso": "❌ No reembolsable"
+    }
+  },
+  {
+    "id": "evt-0016",
+    "title": "Confesiones Paranormales",
+    "categoria": "🧩 Otros",
+    "artistas": ["💎 Invitados Especiales"],
+    "ciudad": "🏙️ Lima",
+    "lugar": "📍 Por confirmar",
+    "fecha": "📅 2025",
+    "hora": "🕒 20:00 - 23:30",
+    "precios": "💵 60.00",
+    "moneda": "🪙 PEN",
+    "stock": "📈 600",
+    "soldOut": false,
+    "popularidad": "⭐ 83",
+    "imagen": "6.jpg",
+    "descripcion": "📗 Vive una noche intensa con invitados especiales, testimonios del público y relatos escalofriantes que te pondrán los pelos de punta. Sé parte de la historia… si te atreves.",
+    "politicas": {
+      "edad": "👥 16+",
+      "reembolso": "❌ No reembolsable"
+    }
+  }
+]
